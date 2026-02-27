@@ -115,14 +115,14 @@
             <li class="nav-item">
               <a data-bs-toggle="collapse" href="#forms">
                 <i class="fas fa-pen-square"></i>
-                <p>Forms</p>
+                <p>POS</p>
                 <span class="caret"></span>
               </a>
               <div class="collapse" id="forms">
                 <ul class="nav nav-collapse">
                   <li>
-                    <a href="?page=form">
-                      <span class="sub-item">Basic Form</span>
+                    <a href="?page=transaction">
+                      <span class="sub-item">Transaction</span>
                     </a>
                   </li>
                 </ul>
